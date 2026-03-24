@@ -1,0 +1,10 @@
+{
+  "protocol_version": "1.0",
+  "type": "site",
+  "site_id": "78ce3b51-8eb5-475d-a292-f28962c45538",
+  "site_url": "https://theatrebuilding.github.io/new-astro-site",
+  "title": "New Astro Site",
+  "site_image": "https://theatrebuilding.github.io/new-astro-site/solidary-media/images/site-image.jpg",
+  "site_image_thumb": "https://theatrebuilding.github.io/new-astro-site/solidary-media/images/site-image_thumb.jpg",
+  "description": "Describe your site in a sentence or two."
+}
